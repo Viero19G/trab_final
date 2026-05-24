@@ -228,3 +228,6 @@ struct TransactionRecord {
 
 function recordDecision(string memory transactionId, Decision decision, uint256 amount) public { ... }
 ```
+Print dos terminais rodando o LAB:
+<img width="1704" height="918" alt="image" src="https://github.com/user-attachments/assets/2194abcd-6af6-403d-98e4-d39884f5bf5d" />
+
