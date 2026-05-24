@@ -1,0 +1,15 @@
+{
+  "name": "lab-2pc-foundry",
+  "version": "1.0.0",
+  "description": "Lab 2PC + Blockchain Sepolia - Aula 6",
+  "main": "coordinator.js",
+  "scripts": {
+    "bankA": "node bankA.js",
+    "bankB": "node bankB.js",
+    "coordinator": "node coordinator.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "ethers": "^6.16.0"
+  }
+}
